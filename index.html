@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Insubordinate Teapot</title>
+    <!-- New Fonts: Comic Neue, Press Start 2P, Courier Prime -->
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Courier+Prime&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Optional Input for Ritual -->
+        <h1 class="secondary-text">The Insubordinate Teapot</h1>
+        <p class="secondary-text subtitle">Because sometimes your coffee just doesn’t want to cooperate.</p>
+        
+        <input type="text" id="ritual-input" placeholder="Type a ritual...">
+
+        <div class="teapot-container">
+            <!-- Huge emoji as temporary teapot image -->
+            <div id="teapot" class="teapot-img">🫖</div>
+        </div>
+        
+        <button id="brew-button">Brew Coffee ☕</button>
+
+        <div id="log-container" class="log-container">
+            <div class="log-entry">Sys: Waiting for brew command...</div>
+        </div>
+    </div>
+    
+    <script src="api/gemini.js"></script>
+    <script src="js/chaos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
