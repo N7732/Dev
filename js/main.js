@@ -25,13 +25,13 @@ document.addEventListener('DOMContentLoaded', () => {
         addLog(`Brew Coffee button clicked. ${ritual ? `Ritual: "${ritual}"` : ''}`, 'user');
         
         brewButton.disabled = true;
-        brewButton.textContent = "Processing... 🤔";
+        brewButton.textContent = "Processing...";
         
         // Predict mood via mock AI
         const isObedient = await window.teapotAI.predictMood(ritual);
         
         brewButton.disabled = false;
-        brewButton.textContent = "Brew Coffee ☕";
+        brewButton.textContent = "Brew Coffee";
         
         if (isObedient) {
             addLog("Okay fine, coffee is served ☕", 'success');
