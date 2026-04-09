@@ -19,14 +19,16 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    overflow: hidden; /* Prevent scrolling during chaos */
+    overflow-x: hidden; /* Prevent horizontal scrolling during chaos */
+    overflow-y: auto; /* Allow vertical scrolling so features aren't hidden */
     transition: background-color 0.3s ease;
 }
 
 #app-container {
     width: 90%;
     max-width: 600px;
-    padding: 2rem;
+    padding: 2rem 1rem;
+    margin: 2rem auto;
     position: relative;
     z-index: 10;
 }
@@ -70,7 +72,7 @@ input:focus {
 }
 
 .teapot-img {
-    font-size: 8rem;
+    font-size: 6rem;
     display: inline-block;
     transition: transform 0.2s ease, filter 0.2s ease;
     user-select: none;
